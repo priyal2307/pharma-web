@@ -7,3 +7,10 @@ coverage/
 test-results/
 playwright-report/
 .DS_Store
+*.tsbuildinfo
+next-env.d.ts
+out/
+build/
+npm-debug.log*
+/blob-report/
+/playwright/.cache/
