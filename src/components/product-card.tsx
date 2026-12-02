@@ -20,16 +20,16 @@ export function ProductCard({ product, headingLevel = "h3" }: { product: Product
         </Link>
       </Heading>
       <p className="mt-2 line-clamp-2 text-sm text-muted-foreground">{product.composition}</p>
-      <dl className="mt-4 flex flex-1 items-end justify-between gap-2 text-sm">
-        <div>
-          <dt className="sr-only">Pack size</dt>
-          <dd className="text-muted-foreground">{product.packSize}</dd>
-        </div>
+      <div className="mt-4 flex flex-1 items-end justify-between gap-2 text-sm">
+        <p className="text-muted-foreground">
+          <span className="sr-only">Pack size: </span>
+          {product.packSize}
+        </p>
         <ArrowRightIcon
           aria-hidden="true"
           className="size-4 text-primary transition-transform group-hover:translate-x-0.5"
         />
-      </dl>
+      </div>
     </article>
   );
 }

@@ -38,20 +38,20 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
           </h2>
           <dl className="mt-4 space-y-4 text-sm">
             {details.map(({ icon: Icon, label, value, href }) => (
-              <div key={label} className="flex gap-3">
-                <Icon aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-primary" />
-                <div>
-                  <dt className="font-medium">{label}</dt>
-                  <dd className="text-muted-foreground">
-                    {href ? (
-                      <a href={href} className="hover:text-foreground hover:underline">
-                        {value}
-                      </a>
-                    ) : (
-                      value
-                    )}
-                  </dd>
-                </div>
+              <div key={label} className="grid grid-cols-[1rem_1fr] gap-x-3">
+                <dt className="contents font-medium">
+                  <Icon aria-hidden="true" className="mt-0.5 size-4 text-primary" />
+                  <span className="font-medium">{label}</span>
+                </dt>
+                <dd className="col-start-2 text-muted-foreground">
+                  {href ? (
+                    <a href={href} className="hover:text-foreground hover:underline">
+                      {value}
+                    </a>
+                  ) : (
+                    value
+                  )}
+                </dd>
               </div>
             ))}
           </dl>
