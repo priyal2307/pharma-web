@@ -1,6 +1,7 @@
 "use client";
 
 import { useActionState, useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
+import { useSearchParams } from "next/navigation";
 import { CheckCircle2Icon, Loader2Icon } from "lucide-react";
 import { submitInquiry, type InquiryState } from "@/app/contact/actions";
 import { fieldErrors, inquirySchema, inquiryTypes, type Inquiry, type InquiryFieldErrors } from "@/lib/inquiry-schema";
@@ -179,4 +180,11 @@ export function InquiryForm({ defaultProduct = "" }: { defaultProduct?: string }
       </Button>
     </form>
   );
+}
+
+/** Reads ?product=<slug> and pre-fills the form. Must render inside <Suspense>. */
+export function InquiryFormWithProduct({ productLabels }: { productLabels: Record<string, string> }) {
+  const slug = useSearchParams().get("product") ?? "";
+  const defaultProduct = productLabels[slug] ?? "";
+  return <InquiryForm key={defaultProduct} defaultProduct={defaultProduct} />;
 }

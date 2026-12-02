@@ -1,17 +1,17 @@
 /**
  * Single source of truth for every company-specific value on the site.
  *
- * The brand below is a FICTIONAL PLACEHOLDER. To launch for a real company,
- * edit this file (and the colour tokens in `src/app/globals.css`, marked
+ * Brand name: Vartiz Life Science. Contact details, address and stats below are still
+ * PLACEHOLDERS — edit this file (and the colour tokens in `src/app/globals.css`, marked
  * "BRAND COLOURS") — no other file should hard-code company details.
  */
 export const siteConfig = {
-  name: "Helixa Pharmaceuticals",
-  shortName: "Helixa",
-  legalName: "Helixa Pharmaceuticals Pvt. Ltd. (placeholder)",
+  name: "Vartiz Life Science",
+  shortName: "Vartiz",
+  legalName: "Vartiz Life Science",
   tagline: "Quality generic formulations, made with care.",
   description:
-    "Helixa Pharmaceuticals is a placeholder brand for a manufacturer and exporter of generic pharmaceutical formulations — tablets, capsules, oral liquids, injectables and topicals.",
+    "Vartiz Life Science is a manufacturer and exporter of generic pharmaceutical formulations — tablets, capsules, oral liquids, injectables and topicals.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   foundedYear: 2008,
   isPlaceholder: true,

@@ -63,8 +63,8 @@ export default function CertificationsPage() {
           role="note"
           className="mb-10 rounded-lg border border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-950"
         >
-          <strong>Demo content:</strong> the certificates below are placeholders for a fictional company and do not
-          represent real certifications.
+          <strong>Demo content:</strong> the certificates below are placeholders and do not represent real
+          certifications.
         </div>
 
         <h2 className="sr-only">Certificates</h2>

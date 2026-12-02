@@ -1,6 +1,6 @@
 [
   {
-    "id": "HX-001",
+    "id": "VZ-001",
     "slug": "paracetamol-tablets-500-mg",
     "name": "Paracetamol Tablets IP",
     "composition": "Each uncoated tablet contains: Paracetamol IP 500 mg",
@@ -14,7 +14,7 @@
     "featured": true
   },
   {
-    "id": "HX-002",
+    "id": "VZ-002",
     "slug": "ibuprofen-tablets-400-mg",
     "name": "Ibuprofen Tablets IP",
     "composition": "Each film-coated tablet contains: Ibuprofen IP 400 mg",
@@ -28,7 +28,7 @@
     "featured": false
   },
   {
-    "id": "HX-003",
+    "id": "VZ-003",
     "slug": "diclofenac-diethylamine-gel-1-16-w-w",
     "name": "Diclofenac Diethylamine Gel",
     "composition": "Diclofenac Diethylamine BP 1.16% w/w (eq. to Diclofenac Sodium 1% w/w) in a gel base",
@@ -42,7 +42,7 @@
     "featured": false
   },
   {
-    "id": "HX-004",
+    "id": "VZ-004",
     "slug": "paracetamol-oral-suspension-250-mg-5-ml",
     "name": "Paracetamol Oral Suspension IP",
     "composition": "Each 5 ml contains: Paracetamol IP 250 mg",
@@ -56,7 +56,7 @@
     "featured": false
   },
   {
-    "id": "HX-005",
+    "id": "VZ-005",
     "slug": "amoxicillin-capsules-500-mg",
     "name": "Amoxicillin Capsules IP",
     "composition": "Each hard gelatin capsule contains: Amoxicillin Trihydrate IP eq. to Amoxicillin 500 mg",
@@ -70,7 +70,7 @@
     "featured": true
   },
   {
-    "id": "HX-006",
+    "id": "VZ-006",
     "slug": "azithromycin-tablets-500-mg",
     "name": "Azithromycin Tablets IP",
     "composition": "Each film-coated tablet contains: Azithromycin (as Dihydrate) IP 500 mg",
@@ -84,7 +84,7 @@
     "featured": true
   },
   {
-    "id": "HX-007",
+    "id": "VZ-007",
     "slug": "amoxicillin-for-oral-suspension-125-mg-5-ml",
     "name": "Amoxicillin for Oral Suspension IP",
     "composition": "Each 5 ml of reconstituted suspension contains: Amoxicillin Trihydrate IP eq. to Amoxicillin 125 mg",
@@ -98,7 +98,7 @@
     "featured": false
   },
   {
-    "id": "HX-008",
+    "id": "VZ-008",
     "slug": "ceftriaxone-for-injection-1-g",
     "name": "Ceftriaxone for Injection IP",
     "composition": "Each vial contains: Ceftriaxone Sodium IP (sterile) eq. to Ceftriaxone 1 g",
@@ -112,7 +112,7 @@
     "featured": true
   },
   {
-    "id": "HX-009",
+    "id": "VZ-009",
     "slug": "ciprofloxacin-eye-drops-0-3-w-v",
     "name": "Ciprofloxacin Eye Drops",
     "composition": "Ciprofloxacin Hydrochloride IP eq. to Ciprofloxacin 0.3% w/v; Benzalkonium Chloride 0.01% w/v (preservative)",
@@ -126,7 +126,7 @@
     "featured": false
   },
   {
-    "id": "HX-010",
+    "id": "VZ-010",
     "slug": "clotrimazole-cream-1-w-w",
     "name": "Clotrimazole Cream IP",
     "composition": "Clotrimazole IP 1% w/w in a cream base",
@@ -140,7 +140,7 @@
     "featured": false
   },
   {
-    "id": "HX-011",
+    "id": "VZ-011",
     "slug": "metformin-hydrochloride-tablets-500-mg",
     "name": "Metformin Hydrochloride Tablets IP",
     "composition": "Each film-coated tablet contains: Metformin Hydrochloride IP 500 mg",
@@ -154,7 +154,7 @@
     "featured": true
   },
   {
-    "id": "HX-012",
+    "id": "VZ-012",
     "slug": "glimepiride-tablets-2-mg",
     "name": "Glimepiride Tablets IP",
     "composition": "Each uncoated tablet contains: Glimepiride IP 2 mg",
@@ -168,7 +168,7 @@
     "featured": false
   },
   {
-    "id": "HX-013",
+    "id": "VZ-013",
     "slug": "atorvastatin-tablets-10-mg",
     "name": "Atorvastatin Tablets IP",
     "composition": "Each film-coated tablet contains: Atorvastatin Calcium IP eq. to Atorvastatin 10 mg",
@@ -182,7 +182,7 @@
     "featured": true
   },
   {
-    "id": "HX-014",
+    "id": "VZ-014",
     "slug": "amlodipine-tablets-5-mg",
     "name": "Amlodipine Tablets IP",
     "composition": "Each uncoated tablet contains: Amlodipine Besilate IP eq. to Amlodipine 5 mg",
@@ -196,7 +196,7 @@
     "featured": false
   },
   {
-    "id": "HX-015",
+    "id": "VZ-015",
     "slug": "losartan-potassium-tablets-50-mg",
     "name": "Losartan Potassium Tablets IP",
     "composition": "Each film-coated tablet contains: Losartan Potassium IP 50 mg",
@@ -210,7 +210,7 @@
     "featured": false
   },
   {
-    "id": "HX-016",
+    "id": "VZ-016",
     "slug": "omeprazole-capsules-20-mg",
     "name": "Omeprazole Capsules IP",
     "composition": "Each hard gelatin capsule contains: Omeprazole IP 20 mg (as enteric-coated pellets)",
@@ -224,7 +224,7 @@
     "featured": false
   },
   {
-    "id": "HX-017",
+    "id": "VZ-017",
     "slug": "pantoprazole-gastro-resistant-tablets-40-mg",
     "name": "Pantoprazole Gastro-resistant Tablets IP",
     "composition": "Each enteric-coated tablet contains: Pantoprazole Sodium IP eq. to Pantoprazole 40 mg",
@@ -238,7 +238,7 @@
     "featured": true
   },
   {
-    "id": "HX-018",
+    "id": "VZ-018",
     "slug": "ondansetron-injection-2-mg-ml",
     "name": "Ondansetron Injection IP",
     "composition": "Each ml contains: Ondansetron Hydrochloride IP eq. to Ondansetron 2 mg; Water for Injections IP q.s.",
@@ -252,7 +252,7 @@
     "featured": false
   },
   {
-    "id": "HX-019",
+    "id": "VZ-019",
     "slug": "cetirizine-hydrochloride-tablets-10-mg",
     "name": "Cetirizine Hydrochloride Tablets IP",
     "composition": "Each film-coated tablet contains: Cetirizine Hydrochloride IP 10 mg",
@@ -266,7 +266,7 @@
     "featured": false
   },
   {
-    "id": "HX-020",
+    "id": "VZ-020",
     "slug": "cetirizine-hydrochloride-syrup-5-mg-5-ml",
     "name": "Cetirizine Hydrochloride Syrup",
     "composition": "Each 5 ml contains: Cetirizine Hydrochloride IP 5 mg in a flavoured syrup base",
@@ -280,7 +280,7 @@
     "featured": false
   },
   {
-    "id": "HX-021",
+    "id": "VZ-021",
     "slug": "cholecalciferol-soft-gelatin-capsules-60-000-iu",
     "name": "Cholecalciferol Soft Gelatin Capsules",
     "composition": "Each soft gelatin capsule contains: Cholecalciferol (Vitamin D3) IP 60,000 IU",
@@ -294,7 +294,7 @@
     "featured": false
   },
   {
-    "id": "HX-022",
+    "id": "VZ-022",
     "slug": "ferrous-ascorbate-and-folic-acid-tablets-100-mg-1-5-mg",
     "name": "Ferrous Ascorbate and Folic Acid Tablets",
     "composition": "Each film-coated tablet contains: Ferrous Ascorbate eq. to elemental Iron 100 mg; Folic Acid IP 1.5 mg",

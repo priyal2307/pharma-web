@@ -52,7 +52,7 @@ export function SiteFooter() {
           </p>
           <p>
             © {year} {siteConfig.legalName}.{" "}
-            {siteConfig.isPlaceholder && "This is a demonstration website for a fictional company."}
+            {siteConfig.isPlaceholder && "Demonstration website: contact details, certifications and product data are placeholders."}
           </p>
         </div>
       </div>

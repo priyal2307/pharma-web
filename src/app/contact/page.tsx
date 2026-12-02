@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { ClockIcon, MailIcon, MapPinIcon, PhoneIcon } from "lucide-react";
 import { formattedAddress, siteConfig } from "@/config/site";
-import { getProductBySlug } from "@/lib/products";
+import { Suspense } from "react";
+import { products } from "@/lib/products";
 import { Container, PageHeader } from "@/components/page-header";
-import { InquiryForm } from "@/components/inquiry-form";
+import { InquiryForm, InquiryFormWithProduct } from "@/components/inquiry-form";
 
 export const metadata: Metadata = {
   title: "Contact & request a quote",
@@ -11,11 +12,10 @@ export const metadata: Metadata = {
   alternates: { canonical: "/contact" },
 };
 
-export default async function ContactPage({ searchParams }: { searchParams: Promise<{ product?: string }> }) {
-  const { product: slug } = await searchParams;
-  const product = slug ? getProductBySlug(slug) : undefined;
-  const defaultProduct = product ? `${product.name} ${product.strength}` : "";
+// Small slug → label map so the client form can pre-fill ?product= while this page stays static.
+const productLabels = Object.fromEntries(products.map((p) => [p.slug, `${p.name} ${p.strength}`]));
 
+export default function ContactPage() {
   const details = [
     { icon: MailIcon, label: "Email", value: siteConfig.contact.email, href: `mailto:${siteConfig.contact.email}` },
     { icon: PhoneIcon, label: "Phone", value: siteConfig.contact.phone, href: siteConfig.contact.phoneHref },
@@ -30,7 +30,9 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
       </PageHeader>
       <Container className="grid gap-12 py-12 lg:grid-cols-[1fr_20rem]">
         <section aria-label="Inquiry form">
-          <InquiryForm key={defaultProduct} defaultProduct={defaultProduct} />
+          <Suspense fallback={<InquiryForm />}>
+            <InquiryFormWithProduct productLabels={productLabels} />
+          </Suspense>
         </section>
         <aside aria-labelledby="contact-details-heading" className="h-fit rounded-xl border bg-secondary/50 p-6">
           <h2 id="contact-details-heading" className="font-semibold">
