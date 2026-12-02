@@ -23,7 +23,7 @@ export const inquirySchema = z.object({
     .min(10, "Please add a few details (at least 10 characters).")
     .max(2000, "Please keep your message under 2000 characters."),
   // Honeypot: real users never see or fill this field.
-  website: z.string().max(0).optional().or(z.literal("")),
+  website: z.string().optional(),
 });
 
 export type Inquiry = z.infer<typeof inquirySchema>;
